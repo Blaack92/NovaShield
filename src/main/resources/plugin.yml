@@ -1,0 +1,19 @@
+name: NovaShield
+version: 1.0.0
+main: com.Blaack92.novashield.NovaShieldPlugin
+api-version: '1.21'
+
+commands:
+  novashield:
+    aliases: [nova]
+    description: Toggle NovaShield
+
+permissions:
+  novashield.use:
+    default: false
+
+  novashield.toggle:
+    default: false
+
+  novashield.admin:
+    default: op

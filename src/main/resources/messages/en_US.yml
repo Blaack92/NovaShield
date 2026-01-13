@@ -1,0 +1,65 @@
+# =========================
+# NovaShield Messages
+# =========================
+# You can freely customize all texts
+# Colors: § or & (depending on loader)
+
+prefix: "§8[§bNovaShield§8] "
+
+nova:
+  enabled:
+    title: "§a§lNovaShield Enabled"
+    lines:
+      - "§7━━━━━━━━━━━━━━━━━━━━"
+      - "§fA §bNovaShield §fis forming around you."
+      - "§fYou are now protected from:"
+      - "§8• §fPlayers"
+      - ""
+      - "§7Use §b/nova off §7to disable it."
+      - "§7━━━━━━━━━━━━━━━━━━━━"
+
+  enabled_plus:
+    title: "§d§lNovaShield+ Enabled"
+    lines:
+      - "§7━━━━━━━━━━━━━━━━━━━━"
+      - "§fA §dNovaShield+ §fsurrounds you."
+      - "§fYou are protected from:"
+      - "§8• §fPlayers"
+      - "§8• §fAnimals"
+      - "§8• §fMonsters"
+      - ""
+      - "§dA unique rainbow-like energy envelops you."
+      - "§7━━━━━━━━━━━━━━━━━━━━"
+
+  disabled:
+    title: "§c§lNovaShield Disabled"
+    lines:
+      - "§7━━━━━━━━━━━━━━━━━━━━"
+      - "§fYour NovaShield has been disabled."
+      - "§7━━━━━━━━━━━━━━━━━━━━"
+
+  no_permission:
+    lines:
+      - "§cYou do not have permission to use NovaShield."
+
+  already_enabled:
+    lines:
+      - "§eYour NovaShield is already enabled."
+
+  already_disabled:
+    lines:
+      - "§eYour NovaShield is already disabled."
+
+join:
+  premium_auto_enable:
+    title: "§d§lNovaShield+ Enabled"
+    lines:
+      - "§7━━━━━━━━━━━━━━━━━━━━"
+      - "§fYour §dNovaShield+ §fhas been automatically enabled."
+      - "§fYou are protected from:"
+      - "§8• §fPlayers"
+      - "§8• §fAnimals"
+      - "§8• §fMonsters"
+      - ""
+      - "§7Have fun & stay protected!"
+      - "§7━━━━━━━━━━━━━━━━━━━━"

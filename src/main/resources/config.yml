@@ -1,0 +1,99 @@
+# =========================
+# NovaShield Config v1
+# =========================
+
+# WICHTIGE INFO:
+# Sobald ein Rank-Permission (z.B. novashield.legend) aktiv ist,
+# werden diese Standard-Werte NICHT verwendet.
+# Rank-Einstellungen befinden sich in der RankConfig.yml
+
+# NovaKnockback → wie stark
+# NovaRange.range → wie weit
+# lift-height / delay / final-y → wie sich der Knockback anfühlt
+
+# =========================
+# Language Settings
+# =========================
+# Available: de_DE, en_US
+Lang: en_US
+
+# -------------------------
+# Standard-Werte (Fallback)
+# -------------------------
+NovaKnockback:
+
+  strength: 1.2
+  # Permission überschreibt:
+  # novashield.knockback.strength.<value>
+  # z.B. novashield.knockback.strength.1.8
+
+NovaRange:
+
+  # Wie stark der Spieler beim Knockback
+  # zuerst nach OBEN gehoben wird
+  # (Y-Geschwindigkeit)
+  lift-height: 1.45
+
+  # Verzögerung zwischen Lift und
+  # seitlichem Wegstoßen
+  # (in Ticks → 20 Ticks = 1 Sekunde)
+  delay-ticks: 2
+
+  # Leichter Y-Wert beim finalen
+  # seitlichen Knockback
+  # sorgt für sanftes Wegstoßen
+  final-y: 0.15
+
+  # Reichweite des NovaShields
+  # in Blöcken um den Spieler herum
+  range: 4
+
+  # Permission überschreibt diesen Wert:
+  # novashield.range.<blocks>
+  # z.B. novashield.range.5
+
+# -------------------------
+# Allgemeine Einstellungen
+# -------------------------
+Settings:
+  cooldown-ms: 200        # Anti-Spam
+  worldknockback:         # 🛡️ Schutz vor Wegkicken vom eigenen Plot
+    world-blacklist:
+      - plotworld
+      - lobby
+  sound:
+    enabled: true
+    join: none
+    trigger: ENTITY_EXPERIENCE_ORB_PICKUP
+
+  visual:
+    color: green          # Default-Farbe
+    mode: PARTICLE_SPHERE # PARTICLE_SPHERE | DISPLAY_PANELS | BOTH
+
+# -------------------------
+# NovaShield+ Plus
+# -------------------------
+# Einstellungen für NovaShield+ Spieler
+# (zusätzlicher Schutz gegen Tiere & Monster)
+
+NovaShieldplus:
+
+  # Wie weit um den Spieler herum
+  # Mobs/Tiere zurückgestoßen werden
+  # (in Blöcken)
+  mob-knockback-range: 6
+
+  # Wie stark das Mob/Tier beim NovaShield+
+  # zuerst nach OBEN gehoben wird
+  # (Y-Geschwindigkeit, z. B. 0.45 = leichter Lift)
+  mob-knockback-lift-height: 1.45
+
+  # Verzögerung zwischen Lift und
+  # seitlichem Wegstoßen
+  # (in Ticks → 20 Ticks = 1 Sekunde)
+  mob-knockback-delay-ticks: 4
+
+  # Leichter Y-Wert beim finalen
+  # seitlichen Knockback
+  # verhindert hartes Runterziehen
+  mob-knockback-final-y: 0.15
